@@ -1,0 +1,89 @@
+{
+  "classId": "REPLACE_WITH_APPROVED_CLASS_ID",
+  "events": [
+    {
+      "date": "2026-12-15",
+      "title": "응급처치",
+      "detail": "4교시 · 교실",
+      "type": "school"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "정서지원 프로그램",
+      "detail": "5~6교시 · 기술실",
+      "type": "school"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "진로인성캠프",
+      "detail": "1~4교시 · 교실",
+      "type": "school"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "미래 직업인 역량 강화 프로그램",
+      "detail": "1~4교시 · 교실",
+      "type": "school"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "질문으로 여는 AI 활용 문제해결",
+      "detail": "5~7교시",
+      "type": "school"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "동아리",
+      "detail": "5~6교시 · 동아리 교실",
+      "type": "activity"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "동아리발표회",
+      "detail": "1~4교시 · 조회 후 동아리실",
+      "type": "activity"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "축제",
+      "detail": "5~6교시 · 체육관",
+      "type": "school"
+    },
+    {
+      "date": "2026-12-25",
+      "title": "메리 크리스마스",
+      "detail": "공휴일",
+      "type": "holiday"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "대학생 멘토링",
+      "detail": "5~7교시",
+      "type": "school"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "뮤지컬 관람",
+      "detail": "5~6교시 · 체육관",
+      "type": "activity"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "진로독서 마감",
+      "detail": "제출 마감",
+      "type": "deadline"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "새해",
+      "detail": "공휴일",
+      "type": "holiday"
+    },
+    {
+      "date": "2027-01-05",
+      "title": "방학식",
+      "detail": "시간 미기재",
+      "type": "school"
+    }
+  ]
+}

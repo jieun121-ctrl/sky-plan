@@ -1,0 +1,32 @@
+rules_version = '2';
+service cloud.firestore {
+ match /databases/{database}/documents {
+  function signedIn(){return request.auth != null;}
+  function approved(){return signedIn() && get(/databases/$(database)/documents/users/$(request.auth.uid)).data.status == "approved";}
+  function inClass(classId){return approved() && get(/databases/$(database)/documents/users/$(request.auth.uid)).data.classId == classId;}
+  match /users/{uid} {
+   allow read: if signedIn() && request.auth.uid == uid;
+   allow create: if signedIn() && request.auth.uid == uid && request.resource.data.status == "pending";
+   allow update: if signedIn() && request.auth.uid == uid
+     && request.resource.data.diff(resource.data).affectedKeys().hasOnly(["displayName"]);
+   match /devices/{token} {
+    allow read, write: if signedIn() && request.auth.uid == uid && approved();
+   }
+   match /notifications/{id} {
+    allow read, update: if signedIn() && request.auth.uid == uid && approved();
+    allow create, delete: if false;
+   }
+  }
+  match /classes/{classId}/events/{eventId} {
+   allow read: if inClass(classId);
+   allow create: if inClass(classId) && request.resource.data.createdBy == request.auth.uid;
+   allow update, delete: if inClass(classId) && resource.data.createdBy == request.auth.uid;
+  }
+  match /classes/{classId}/tasks/{taskId} {
+   allow read: if inClass(classId);
+   allow create: if inClass(classId) && request.resource.data.createdBy == request.auth.uid;
+   allow update: if inClass(classId);
+   allow delete: if inClass(classId) && resource.data.createdBy == request.auth.uid;
+  }
+ }
+}

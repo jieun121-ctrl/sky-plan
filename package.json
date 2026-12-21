@@ -1,0 +1,19 @@
+{
+  "name": "skyplan",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "deploy:hosting": "firebase deploy --only hosting",
+    "deploy:backend": "firebase deploy --only functions,firestore:rules,storage"
+  },
+  "dependencies": {
+    "firebase": "^11.0.0"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0"
+  }
+}
