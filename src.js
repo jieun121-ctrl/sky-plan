@@ -10,12 +10,13 @@ import {
 import { getMessaging, getToken, onMessage, isSupported } from "firebase/messaging";
 
 const firebaseConfig = {
-  apiKey: "YOUR_FIREBASE_API_KEY",
-  authDomain: "YOUR_PROJECT_ID.firebaseapp.com",
-  projectId: "YOUR_PROJECT_ID",
-  storageBucket: "YOUR_PROJECT_ID.firebasestorage.app",
-  messagingSenderId: "YOUR_MESSAGING_SENDER_ID",
-  appId: "YOUR_FIREBASE_APP_ID"
+  apiKey: "AIzaSyBRK193K0lEK9svpeUTHjRCrrqmNE6Q1EY",
+  authDomain: "sky-plan-b9e59.firebaseapp.com",
+  projectId: "sky-plan-b9e59",
+  storageBucket: "sky-plan-b9e59.firebasestorage.app",
+  messagingSenderId: "754207006814",
+  appId: "1:754207006814:web:c9a40f97a9158d008894cf",
+  measurementId: "G-TCKKJXP11N"
 };
 const vapidKey = "YOUR_WEB_PUSH_CERTIFICATE_KEY_PAIR";
 const configured = !Object.values(firebaseConfig).some(v => String(v).startsWith("YOUR_"));
